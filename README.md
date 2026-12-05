@@ -1,5 +1,5 @@
 <div align="center">
-<h1><img src="assets/mascot.png" alt="MaLiu mascot" height="48" align="absmiddle"> MaLiu</h1>
+<h1><img src="assets/maliu_logo.svg" alt="MaLiu logo" height="40" align="absmiddle"> MaLiu</h1>
 <p><b>M</b>obile <b>A</b>gent. <b>L</b>eave <b>I</b>t to <b>U</b>s.</p>
 <p align="center">
   <a href="https://developer.android.com/"><img src="https://img.shields.io/badge/Android-supported-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Android"></a>
