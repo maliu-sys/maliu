@@ -1,6 +1,6 @@
 # MaLiu
 
-<img src="../assets/maliu_logo.png" alt="MaLiu logo" width="96" />
+<img src="../assets/mascot.png" alt="MaLiu mascot" width="160" />
 
 **Mobile Agent. Leave It to Us.**
 

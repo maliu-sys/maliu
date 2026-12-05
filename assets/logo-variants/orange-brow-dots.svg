@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="1024" height="1024">
+  <defs>
+    <clipPath id="bundle-left">
+      <path d="M -20 -20 L 106 -20 C 90 65, 94 148, 114 240 L -20 240 Z" />
+    </clipPath>
+    <clipPath id="bundle-topright">
+      <path d="M 106 -20 L 240 -20 L 240 144 C 192 136, 142 144, 104 162 C 96 102, 94 42, 106 -20 Z" />
+    </clipPath>
+    <clipPath id="bundle-bottomright">
+      <path d="M 104 162 C 142 144, 192 136, 240 144 L 240 240 L 114 240 C 108 208, 105 184, 104 162 Z" />
+    </clipPath>
+  </defs>
+  <g id="background">
+    <rect x="0" y="0" width="220" height="220" fill="#FDF8EC" />
+    <g clip-path="url(#bundle-left)">
+      <g fill="#F6EEE0">
+        <path d="M -7 -15 C -25 68, -21 150, -1 235 L 16 235 C -4 150, -8 68, 10 -15 Z" />
+        <path d="M 27 -15 C 9 68, 13 150, 33 235 L 50 235 C 30 150, 26 68, 44 -15 Z" />
+        <path d="M 61 -15 C 43 68, 47 150, 67 235 L 84 235 C 64 150, 60 68, 78 -15 Z" />
+        <path d="M 95 -15 C 77 68, 81 150, 101 235 L 118 235 C 98 150, 94 68, 112 -15 Z" />
+      </g>
+      <g stroke="#B0A391" stroke-width="3.5" stroke-linecap="round" fill="none">
+        <path d="M 10 -15 C -8 68, -4 150, 16 235" />
+        <path d="M 27 -15 C 9 68, 13 150, 33 235" />
+        <path d="M 44 -15 C 26 68, 30 150, 50 235" />
+        <path d="M 61 -15 C 43 68, 47 150, 67 235" />
+        <path d="M 78 -15 C 60 68, 64 150, 84 235" />
+        <path d="M 95 -15 C 77 68, 81 150, 101 235" />
+      </g>
+    </g>
+    <g clip-path="url(#bundle-topright)">
+      <g fill="#F6EEE0">
+        <path d="M 88 -3 C 138 -21, 188 -19, 236 -1 L 236 17 C 188 -1, 138 -3, 88 15 Z" />
+        <path d="M 88 33 C 138 15, 188 17, 236 35 L 236 53 C 188 35, 138 33, 88 51 Z" />
+        <path d="M 88 69 C 138 51, 188 53, 236 71 L 236 89 C 188 71, 138 69, 88 87 Z" />
+        <path d="M 88 105 C 138 87, 188 89, 236 107 L 236 125 C 188 107, 138 105, 88 123 Z" />
+        <path d="M 88 141 C 138 123, 188 125, 236 143 L 236 161 C 188 143, 138 141, 88 159 Z" />
+      </g>
+      <g stroke="#B0A391" stroke-width="3.5" stroke-linecap="round" fill="none">
+        <path d="M 88 15 C 138 -3, 188 -1, 236 17" />
+        <path d="M 88 33 C 138 15, 188 17, 236 35" />
+        <path d="M 88 51 C 138 33, 188 35, 236 53" />
+        <path d="M 88 69 C 138 51, 188 53, 236 71" />
+        <path d="M 88 87 C 138 69, 188 71, 236 89" />
+        <path d="M 88 105 C 138 87, 188 89, 236 107" />
+        <path d="M 88 123 C 138 105, 188 107, 236 125" />
+        <path d="M 88 141 C 138 123, 188 125, 236 143" />
+      </g>
+    </g>
+    <g clip-path="url(#bundle-bottomright)">
+      <g fill="#F6EEE0">
+        <path d="M 94 158 C 140 134, 188 122, 238 126 L 238 143 C 191 139, 145 151, 98 176 Z" />
+        <path d="M 102 194 C 150 168, 194 156, 238 160 L 238 177 C 197 173, 155 185, 106 212 Z" />
+        <path d="M 110 230 C 160 202, 200 190, 238 194 L 238 211 C 203 207, 165 219, 114 248 Z" />
+      </g>
+      <g stroke="#B0A391" stroke-width="3.5" stroke-linecap="round" fill="none">
+        <path d="M 98 176 C 145 151, 191 139, 238 143" />
+        <path d="M 102 194 C 150 168, 194 156, 238 160" />
+        <path d="M 106 212 C 155 185, 197 173, 238 177" />
+        <path d="M 110 230 C 160 202, 200 190, 238 194" />
+        <path d="M 114 248 C 165 219, 203 207, 238 211" />
+      </g>
+    </g>
+    <path d="M 106 -10 C 90 65, 94 148, 114 230" stroke="#A09280" stroke-width="3.9" fill="none" />
+    <path d="M 103 161 C 142 144, 192 136, 230 144" stroke="#A09280" stroke-width="3.9" fill="none" />
+  </g>
+  <g id="foreground">
+    <g id="eye-left">
+      <circle cx="78.5" cy="103" r="27.5" fill="#E26036" stroke="#181615" stroke-width="4.0" />
+      <circle cx="78.5" cy="103" r="21.6" fill="none" stroke="#181615" stroke-width="2.2" />
+      <rect x="66.7" y="93.2" width="23.6" height="6.0" rx="3.0" fill="#181615" />
+      <circle cx="70.1" cy="109.8" r="3.9" fill="#181615" />
+      <circle cx="86.9" cy="109.8" r="3.9" fill="#181615" />
+    </g>
+    <g id="eye-right">
+      <circle cx="141.5" cy="103" r="27.5" fill="#E26036" stroke="#181615" stroke-width="4.0" />
+      <circle cx="141.5" cy="103" r="21.6" fill="none" stroke="#181615" stroke-width="2.2" />
+      <rect x="129.7" y="93.2" width="23.6" height="6.0" rx="3.0" fill="#181615" />
+      <circle cx="133.1" cy="109.8" r="3.9" fill="#181615" />
+      <circle cx="149.9" cy="109.8" r="3.9" fill="#181615" />
+    </g>
+        <g id="safety-pin">
+      <rect x="97.4" y="166.5" width="5.0" height="60" fill="#7A8E95" stroke="#181615" stroke-width="3.8" />
+      <rect x="117.6" y="166.5" width="5.0" height="60" fill="#7A8E95" stroke="#181615" stroke-width="3.8" />
+      <path d="M 95.0 167.5 C 95.0 151.5, 100.8 144, 110 144 C 119.2 144, 125.0 151.5, 125.0 167.5 C 125.0 170.5, 123.0 171.5, 119.2 171.5 C 115.8 171.5, 114.0 169.6, 114.0 167.0 C 114.0 164.8, 115.6 163.4, 115.3 161.2 C 115.0 159.0, 111.5 158.8, 110.2 161.8 C 108.8 165.2, 107.2 171.5, 101.8 171.5 C 96.8 171.5, 95.0 170.5, 95.0 167.5 Z" fill="#4E6269" stroke="#181615" stroke-width="4.0" stroke-linejoin="round" />
+      <path d="M 100.2 158.8 C 100.6 153.2, 103.6 149.4, 108.0 148.4" fill="none" stroke="#F2F8FA" stroke-width="2.6" stroke-linecap="round" />
+      <circle cx="99.8" cy="163.2" r="1.3" fill="#F2F8FA" />
+    </g>
+  </g>
+</svg>
