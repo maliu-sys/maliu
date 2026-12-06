@@ -13,7 +13,7 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/png', href: '/maliu/maliu_logo.png' }],
   ],
   themeConfig: {
-    logo: '/maliu_logo.svg',
+    logo: '/maliu_logo.png',
     sidebar: [
       { text: 'Home', link: '/' },
       { text: 'Development', link: '/dev' },

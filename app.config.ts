@@ -15,7 +15,6 @@ const config: ExpoConfig = {
     permissions: ['INTERNET'],
     adaptiveIcon: {
       foregroundImage: './assets/adaptive-foreground.png',
-      backgroundImage: './assets/adaptive-background.png',
       backgroundColor: '#FDF8EC',
     },
   },
