@@ -4,8 +4,6 @@ import {
   AppState, // indicate the APP state, 'active'(foreground), 'background', 'inactive'
   BackHandler,
   Keyboard,
-  Pressable,
-  Text,
   View,
 } from 'react-native';
 import { runTurn } from '../agent/turn';
@@ -32,7 +30,6 @@ import { BrowserController } from '../browser/controller';
 import { ScreenController } from '../device/screen';
 import { useScreenAccess } from '../device/use-screen-access';
 import { useScreenAccessPrompt } from '../device/screen-prompt';
-import { useTheme } from '../components/theme';
 
 const RUN_KEEP_AWAKE = 'maliu-run';
 
@@ -43,7 +40,6 @@ export function MainScreen({
   initialConversation: Conversation;
   initialSettings: ModelSettings;
 }) {
-  const theme = useTheme();
   const [browser] = useState(() => new BrowserController());
   const [screenAccess] = useState(() => new ScreenController());
   const access = useScreenAccess(screenAccess);
@@ -330,20 +326,6 @@ export function MainScreen({
           onSend={(text) => void send(text)}
           onStop={() => controller.current?.abort(new Error('Stopped.'))}
         />
-        <Pressable
-          accessibilityRole="button"
-          onPress={() => setScreen('browser')}
-          style={{
-            minHeight: 44,
-            justifyContent: 'center',
-            alignItems: 'center',
-            backgroundColor: theme.surface,
-          }}
-        >
-          <Text style={{ color: theme.accent }}>
-            {handoff ? 'Continue in browser' : 'Open browser'}
-          </Text>
-        </Pressable>
       </View>
       {content}
       <NavigationDrawer
