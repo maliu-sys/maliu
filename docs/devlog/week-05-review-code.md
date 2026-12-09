@@ -42,4 +42,12 @@ APP 整体 UI 如下所示：
 
 爽！
 
-## 浏览器代码 Review
+## 看 Harness 设计
+
+投完 OSDI 之后抽空摸摸鱼看了这个[链接](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)。画的确实漂亮，啥时候我的论文里的图能画到这个水平啊。
+
+我感觉看下来，似乎 memory + interface 才是 personal agent 的重点。memory 用于存储个性化的用户数据，而 interface 用于降低用户的使用难度。
+
+目前的 memory 肯定是不够的，skill 功能还是没有，也没办法主动搜集手机上其他 APP 的数据。interface 其实相比于 PC 软件，要更加自然一些，核心是 tool 的设计，足够好的 tool 才能让 APP 更加好用。
+
+另外沙箱和权限问题还是没有什么很好的解法啊，怎么才能做好呢？总不能真的开发一个系统吧。
